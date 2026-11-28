@@ -1,0 +1,8 @@
+# PyTorch cai rieng theo may (xem README). Cac thu vien con lai:
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+jupyterlab
+ipykernel
